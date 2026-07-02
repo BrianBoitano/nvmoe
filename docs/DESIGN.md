@@ -113,8 +113,12 @@ rest of your RAM" is the differentiator vs every exps=CPU setup.
 ## Risks
 
 - llama.cpp upstream could ship direct-IO expert paging first (there are
-  open discussions about mmap alternatives). Mitigation: build as a patch
-  series against llama.cpp so upstreaming IS the win condition.
+  open discussions about mmap alternatives). nvmoe therefore ships as a
+  standalone repo + patch set against llama.cpp, not as a PR-first project.
+  Note: llama.cpp's contribution policy (AGENTS.md/CONTRIBUTING.md) does not
+  accept predominantly AI-generated PRs — private forks are explicitly
+  exempt, which is what nvmoe is. Any future upstream submission must be
+  human-authored and human-owned.
 - Consumer NVMe sustained-read behavior under mixed-size random reads may
   land under 7GB/s; measure early (Phase 1 includes an fio profile of the
   990 PRO at expert-sized reads).
