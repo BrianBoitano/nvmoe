@@ -41,17 +41,11 @@ writing large amounts of code.
 - State your hardware when reporting numbers (GPU, RAM channels/speed, SSD,
   PCIe generation).
 
-## Provenance and the llama.cpp upstream policy
+## llama.cpp upstream
 
-This project was bootstrapped with heavy AI assistance (Claude), openly. The
-maintainer reviews and owns everything merged. Two consequences:
-
-1. If you use AI tools for a contribution, say so in the PR — same standard.
-2. The `collector/` code is a *private-fork example tool* for llama.cpp.
-   llama.cpp upstream does not accept predominantly AI-generated PRs
-   (see their CONTRIBUTING.md); private forks are explicitly exempt, which is
-   what this is. Do not submit nvmoe code upstream to llama.cpp unless you
-   personally authored it and can defend it there.
+The `collector/` code is a *private-fork example tool* for llama.cpp. Do not
+submit nvmoe code upstream to llama.cpp unless you personally authored it and
+can defend it there.
 
 ## License
 
